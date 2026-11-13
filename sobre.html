@@ -1,0 +1,204 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BibliOS - Sobre o Projeto</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 40px 20px 0;
+            background-color: #f3f6fa;
+            font-family: 'DM Sans', sans-serif;
+            color: #24364b;
+        }
+
+        .content {
+            max-width: 850px;
+            margin: 0 auto 50px;
+        }
+
+        #sobre {
+            background-color: #ffffff;
+            padding: 45px 55px;
+            border-radius: 14px;
+            border: 1px solid #e1e8f0;
+            box-shadow: 0 8px 30px rgba(16, 39, 68, 0.06);
+        }
+
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 34px;
+            font-weight: 600;
+            color: #173657;
+            margin-top: 0;
+            margin-bottom: 30px;
+            padding-bottom: 18px;
+            border-bottom: 1px solid #dce5ef;
+        }
+
+        .logo-container {
+            text-align: center;
+            padding: 25px 20px;
+            margin-bottom: 30px;
+            background-color: #f5f8fc;
+            border: 1px solid #e5ecf3;
+            border-radius: 12px;
+        }
+
+        .about-logo {
+            display: block;
+            width: 200px;
+            max-width: 100%;
+            height: auto;
+            margin: auto;
+        }
+
+        p {
+            font-size: 15px;
+            line-height: 1.9;
+            color: #50647a;
+            text-align: justify;
+            margin-bottom: 35px;
+        }
+
+        h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 25px;
+            font-weight: 600;
+            color: #173657;
+            margin-top: 35px;
+            margin-bottom: 20px;
+        }
+
+        .integrantes {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+        }
+
+        .integrantes li {
+            background-color: #f5f8fc;
+            border: 1px solid #e1e8f0;
+            border-left: 4px solid #315e8a;
+            border-radius: 8px;
+            padding: 17px 20px;
+            color: #294766;
+            font-size: 14px;
+            font-weight: 600;
+            transition: 0.2s;
+        }
+
+        .integrantes li:hover {
+            background-color: #eaf1f8;
+            transform: translateY(-2px);
+        }
+
+        footer {
+            background-color: #183b60;
+            color: #ffffff;
+            text-align: center;
+            padding: 22px;
+            margin: 0 -20px;
+        }
+
+        footer h6 {
+            margin: 0;
+            font-family: 'DM Sans', sans-serif;
+            font-size: 13px;
+            font-weight: 400;
+            letter-spacing: 0.5px;
+        }
+
+        @media (max-width: 600px) {
+            body {
+                padding: 15px 15px 0;
+            }
+
+            #sobre {
+                padding: 28px 22px;
+            }
+
+            h1 {
+                font-size: 28px;
+            }
+
+            h3 {
+                font-size: 23px;
+            }
+
+            .integrantes {
+                grid-template-columns: 1fr;
+            }
+
+            p {
+                text-align: left;
+            }
+
+            footer {
+                margin: 0 -15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<main class="content">
+
+    <section id="sobre">
+
+        <h1>Sobre o BibliOS</h1>
+
+        <div class="logo-container">
+            <img class="about-logo"
+                 src="BibliOS.png"
+                 alt="Logo do BibliOS"
+                 width="200">
+        </div>
+
+        <p>
+            O BibliOS foi criado para facilitar a organização
+            de bibliotecas, ajudando no cadastro de livros e
+            leitores e no controle de empréstimos e devoluções.
+            O sistema busca tornar as atividades da biblioteca
+            mais simples, rápidas e organizadas.
+        </p>
+
+        <h3>Integrantes do projeto</h3>
+
+        <ul class="integrantes">
+            <li>Gabriela Oliveira</li>
+            <li>Natálya Lozovoy</li>
+            <li>Alana Guimarães</li>
+            <li>Rafaela Mello</li>
+        </ul>
+        <br>
+<div style="text-align: center; margin: 30px 0;">
+    <button type="button" onclick="window.location.href='BibliOS2certo.html'"
+    style="background-color: #cce1f9; color: #173657; padding: 12px 25px; border: none; border-radius: 8px; cursor: pointer; font-size: 16px;">
+        Voltar ao início
+    </button>
+</div>
+    </section>
+
+</main>
+
+<footer>
+    <h6>Site criado em 09/10</h6>
+</footer>
+
+</body>
+</html>

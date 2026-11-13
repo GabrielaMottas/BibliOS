@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BibliOS - Sistema de Biblioteca</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+:root{--navy:#102b4a;--blue:#345e88;--light:#eaf1f7;--line:#e2eaf1;--ink:#253b50}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:105px}body{margin:0;background:#f5f7fa;color:var(--ink);font:15px/1.7 'DM Sans',Arial,sans-serif}
+.hero{background:linear-gradient(120deg,#102b4a,#254d75);color:#fff;padding:68px 22px 62px;text-align:center}.hero-inner{max-width:780px;margin:auto}.hero img{width:170px;max-width:90%;border-radius:18px;background:white;padding:8px;box-shadow:0 14px 38px #071b3040}.hero h1{font:600 clamp(34px,5vw,54px)/1.2 'Playfair Display',Georgia,serif;margin:22px 0 15px}.hero p{max-width:650px;margin:0 auto;color:#dce8f3;font-size:16px}
+.site-nav{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10;box-shadow:0 4px 18px #102b4a0a}.site-nav ul{display:flex;flex-wrap:wrap;justify-content:center;gap:5px;list-style:none;margin:0;padding:13px 18px}.site-nav a{display:block;color:var(--navy);text-decoration:none;font-weight:600;font-size:13px;padding:10px 13px;border-radius:7px;transition:.2s}.site-nav a:hover{background:var(--light);color:var(--blue)}
+.content{max-width:1120px;margin:36px auto;padding:0 22px}section{background:#fff;padding:35px 40px;margin-bottom:28px;border:1px solid var(--line);border-radius:15px;box-shadow:0 9px 32px #102b4a09;overflow-x:auto}h2,h3{font-family:'Playfair Display',Georgia,serif;color:var(--navy);line-height:1.35}h2{font-size:30px;font-weight:600;margin:0 0 24px;padding-bottom:15px;border-bottom:1px solid var(--line)}h3{font-size:23px;margin:32px 0 16px}.subtitulo{color:#65798e}
+form{max-width:740px}label{display:block;font-size:14px;font-weight:600;color:#2b4864;margin:0 0 7px}input,select,textarea{display:block;width:100%;max-width:620px;border:1px solid #d2dee9;background:#fbfcfe;border-radius:8px;padding:12px 14px;font:inherit;font-size:14px;color:var(--ink);transition:border-color .2s,box-shadow .2s}textarea{resize:vertical;min-height:105px}input:focus,select:focus,textarea:focus{outline:none;border-color:#6289b0;box-shadow:0 0 0 3px #6289b01d}input[type=file]{background:white}button{font:600 14px 'DM Sans',Arial,sans-serif;border:0;background:var(--navy);color:#fff;border-radius:8px;padding:14px 26px;cursor:pointer;transition:.2s}button:hover{background:var(--blue);transform:translateY(-1px)}
+table{width:100%;min-width:580px;border-collapse:collapse;margin:16px 0 25px;font-size:14px}th{background:var(--navy);color:white;text-align:left;padding:15px 16px;font-weight:600}th:first-child{border-radius:8px 0 0 0}th:last-child{border-radius:0 8px 0 0}td{padding:14px 16px;border-bottom:1px solid var(--line);vertical-align:middle}tbody tr:nth-child(even){background:#f7fafd}tbody tr:hover{background:#edf3f9}tfoot td{background:#eaf1f8;font-size:13px;font-weight:600;color:var(--navy)}td img{vertical-align:middle;border-radius:6px;object-fit:cover;margin-right:8px}.small-photo{border-radius:8px;object-fit:cover}hr{border:0;border-top:1px solid var(--line);margin:26px 0}.about-logo{max-width:180px;border-radius:12px}#sobre ul{padding-left:22px}#sobre li{margin:5px 0}footer{background:var(--navy);color:#d9e5f0;text-align:center;padding:23px}footer h6{font-size:13px;font-weight:400;margin:0}
+@media(max-width:700px){.hero{padding:42px 18px}.hero img{width:135px}.site-nav{position:static}.site-nav ul{justify-content:flex-start}.site-nav a{font-size:12px;padding:8px}.content{padding:0 12px;margin:22px auto}section{padding:24px 18px}h2{font-size:26px}}
+</style>
+</head>
+<body>
+<header class="hero"><div class="hero-inner"><img src="BibliOS.png" alt="Logo do BibliOS"><h1>Bem-vindo ao BibliOS!</h1><p>O BibliOS é um sistema de gerenciamento de biblioteca que facilita o cadastro de livros e leitores, além de organizar empréstimos, devoluções e atrasos.</p></div></header>
+<nav class="site-nav"><ul>
+<li><a href="leitores.php">Cadastro de leitores</a></li>
+<li><a href="livros.php">Cadastro de livros</a></li>
+<li><a href="emprestimos.html">Fazer empréstimo</a></li>
+<li><a href="devolucao.html">Devolver livro</a></li>
+<li><a href="listaemprestimo.html">Status dos empréstimos</a></li>
+<li><a href="sobre.html">Sobre a BibliOS</a></li>
+</ul></nav>
+
+
+</html>

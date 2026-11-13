@@ -1,0 +1,216 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BibliOS - Devolução de Livros</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 40px 20px;
+            background-color: #f3f6fa;
+            font-family: 'DM Sans', sans-serif;
+            color: #24364b;
+        }
+
+        .content {
+            max-width: 850px;
+            margin: auto;
+        }
+
+        #devolucao {
+            background-color: #ffffff;
+            padding: 45px 55px;
+            border-radius: 14px;
+            border: 1px solid #e1e8f0;
+            box-shadow: 0 8px 30px rgba(16, 39, 68, 0.06);
+        }
+
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 34px;
+            font-weight: 600;
+            color: #173657;
+            margin-top: 0;
+            margin-bottom: 30px;
+            padding-bottom: 18px;
+            border-bottom: 1px solid #dce5ef;
+        }
+
+        form {
+            width: 100%;
+        }
+
+        label {
+            display: block;
+            color: #294766;
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+
+        input,
+        select,
+        textarea {
+            display: block;
+            width: 100%;
+            padding: 13px 15px;
+            background-color: #fafcff;
+            border: 1px solid #d5e0eb;
+            border-radius: 8px;
+            font-family: 'DM Sans', sans-serif;
+            font-size: 14px;
+            color: #24364b;
+            transition: 0.2s;
+        }
+
+        textarea {
+            resize: vertical;
+            min-height: 110px;
+        }
+
+        textarea::placeholder {
+            color: #9baabc;
+        }
+
+        input:focus,
+        select:focus,
+        textarea:focus {
+            outline: none;
+            border-color: #547da7;
+            background-color: white;
+            box-shadow: 0 0 0 3px rgba(84, 125, 167, 0.12);
+        }
+
+        /* FOTOS E CAPAS */
+
+        .small-photo {
+            display: block;
+            max-width: 100%;
+            height: auto;
+            border-radius: 9px;
+            border: 1px solid #dce5ef;
+            padding: 5px;
+            background-color: #ffffff;
+            box-shadow: 0 4px 12px rgba(16, 39, 68, 0.08);
+        }
+
+        button {
+            background-color: #183b60;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            padding: 14px 30px;
+            font-family: 'DM Sans', sans-serif;
+            font-size: 15px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: 0.25s;
+        }
+
+        button:hover {
+            background-color: #315e8a;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(24, 59, 96, 0.15);
+        }
+
+        @media (max-width: 600px) {
+            body {
+                padding: 15px;
+            }
+
+            #devolucao {
+                padding: 28px 22px;
+            }
+
+            h1 {
+                font-size: 28px;
+            }
+
+            button {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<main class="content">
+
+<section id="devolucao">
+
+    <h1>Registre sua devolução:</h1>
+
+    <form action="arquivo.php" method="POST">
+
+        <label for="pessoa_devolucao">Pessoa:</label>
+        <select id="pessoa_devolucao"
+                name="pessoa_devolucao" required>
+            <option value="">Selecione a pessoa</option>
+            <option value="Ana Oliveira">Ana Oliveira</option>
+            <option value="Pedro Santos">Pedro Santos</option>
+            <option value="Mariana Costa">Mariana Costa</option>
+        </select>
+
+        <br><br>
+
+        <img class="small-photo" src="Ana.jpg"
+             alt="Foto da pessoa" width="80">
+
+        <br><br>
+
+        <label for="livro_devolucao">Livro:</label>
+        <select id="livro_devolucao"
+                name="livro_devolucao" required>
+            <option value="">Selecione o livro</option>
+            <option value="Dom Casmurro">Dom Casmurro</option>
+            <option value="O Pequeno Príncipe">O Pequeno Príncipe</option>
+            <option value="O Hobbit">O Hobbit</option>
+        </select>
+
+        <br><br>
+
+        <img class="small-photo" src="capa-livro.jpg"
+             alt="Capa do livro" width="100">
+
+        <br><br>
+
+        <label for="data_devolucao">Data de devolução:</label>
+        <input type="date" id="data_devolucao"
+               name="data_devolucao" required>
+
+        <br><br><br>
+
+        <label for="obs_devolucao">Observação de devolução:</label>
+        <textarea id="obs_devolucao"
+                  name="obs_devolucao"
+                  rows="4" cols="40"
+                  placeholder="Observações sobre a devolução"></textarea>
+
+        <br><br>
+
+        <button type="submit">Dar baixa</button>
+
+    </form>
+        <br>
+<div style="text-align: center; margin: 30px 0;">
+    <button type="button" onclick="window.location.href='BibliOS2certo.html'"
+    style="background-color: #cce1f9; color: #173657; padding: 12px 25px; border: none; border-radius: 8px; cursor: pointer; font-size: 16px;">
+        Voltar ao início
+    </button>
+</section>
+
+</main>
+
+</body>
+</html>
